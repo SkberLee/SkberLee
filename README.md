@@ -1,7 +1,19 @@
 <img width="100%" src="./orbit.svg" alt="SkberLee · Kotlin / Rust / Godot · 星空下的像素猫">
 
+<p align="center">写点有趣的代码，做点无用但浪漫的事。</p>
+
 <p align="center">
-  <a href="https://github.com/SkberLee?tab=stars">★ 我的收藏</a>
-  &nbsp; · &nbsp;
-  <a href="https://github.com/SkberLee?tab=following">正在关注</a>
+  <img src="https://skillicons.dev/icons?i=java,spring,vue,ts,rust,docker,linux,git" alt="Java · Spring · Vue · TypeScript · Rust · Docker · Linux · Git">
 </p>
+
+#### ✦ 最近收藏
+
+<!-- stars -->
+- [fursonek/smooth](https://github.com/fursonek/smooth)
+- [Astral-Yang/ziplyn](https://github.com/Astral-Yang/ziplyn)
+- [zcnovice/GitX](https://github.com/zcnovice/GitX)
+<!-- /stars -->
+
+[全部收藏 ↗](https://github.com/SkberLee?tab=stars) · [正在关注 ↗](https://github.com/SkberLee?tab=following)
+
+<!-- snake -->
