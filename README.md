@@ -16,4 +16,4 @@
 
 [全部收藏 ↗](https://github.com/SkberLee?tab=stars) · [正在关注 ↗](https://github.com/SkberLee?tab=following)
 
-<!-- snake -->
+<img width="100%" src="./snake.svg" alt="贪吃蛇穿过我的 GitHub 贡献图">
