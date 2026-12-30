@@ -1,0 +1,26 @@
+{
+  "gogs/gogs": [
+    "开发工具",
+    "在自己的服务器上托管 Git 仓库"
+  ],
+  "fursonek/smooth": [
+    "桌面美化",
+    "用 Rust 重构 Windows 11 的任务栏、开始菜单和窗口切换器"
+  ],
+  "Astral-Yang/ziplyn": [
+    "效率工具",
+    "用跨平台图形界面管理压缩包"
+  ],
+  "zcnovice/GitX": [
+    "开发工具",
+    "在 macOS 上浏览交互式提交图，生成提交说明"
+  ],
+  "Tencent/WeKnora": [
+    "知识管理",
+    "把文档整理成可检索的知识库和自动维护的 Wiki"
+  ],
+  "labring/FastGPT": [
+    "人工智能",
+    "用可视化工作流搭建知识库问答应用"
+  ]
+}
