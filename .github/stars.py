@@ -6,6 +6,8 @@ from pathlib import Path
 import subprocess
 import sys
 import os
+import time
+import traceback
 from urllib.request import Request, urlopen
 from xml.etree import ElementTree
 
@@ -21,8 +23,16 @@ state = json.loads(state_path.read_text(encoding="utf8")) if state_path.exists()
 
 def fetch(url, accept="application/vnd.github+json"):
     req = Request("https://api.github.com/users/SkberLee/" + url, headers={"Accept": accept})
-    with urlopen(req, timeout=30) as response:
-        return json.load(response)
+    if token := os.getenv("GH_TOKEN"):
+        req.add_header("Authorization", "Bearer " + token)
+    for attempt in range(3):
+        try:
+            with urlopen(req, timeout=30) as response:
+                return json.load(response)
+        except OSError:
+            if attempt == 2:
+                raise
+            time.sleep(3 * (attempt + 1))
 
 
 def grow(events):
@@ -132,6 +142,11 @@ def link(repo):
 
 
 if __name__ == "__main__":
+    def report_error(kind, exc, tb):
+        print(f"::error::Line {traceback.extract_tb(tb)[0].lineno}: {kind.__name__}: {str(exc)[:160]}")
+        sys.__excepthook__(kind, exc, tb)
+
+    sys.excepthook = report_error
     streak = grow(fetch("events/public?per_page=100"))
     for filename in ("orbit.svg", "rooftop.svg"):
         scene(filename)
@@ -143,11 +158,12 @@ if __name__ == "__main__":
     picks = sorted(week[3:], key=lambda r: r["stargazers_count"], reverse=True)[:3]
     cache_path = folder / "digest.json"
     cache = json.loads(cache_path.read_text(encoding="utf8"))
+    os.environ.pop("GH_TOKEN", None)
     missing = [r for r in recent + picks if r["full_name"] not in cache]
     try:
         summarize(missing)
     except Exception as exc:
-        print("::warning::Summary unavailable, retry next refresh:", type(exc).__name__)
+        print("::warning::Summary unavailable, retry next refresh:", type(exc).__name__, str(exc)[:130])
     lines = [link(r) for r in recent]
     if picks:
         lines += ["", "<details><summary>过去七天 · 更多热门收藏</summary>", ""] + [link(r) for r in picks] + ["", "</details>"]
