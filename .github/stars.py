@@ -130,9 +130,12 @@ def summarize(missing):
         ids = tokenizer.apply_chat_template(prompt, add_generation_prompt=True, return_tensors="pt")
         output = model.generate(ids, attention_mask=torch.ones_like(ids), max_new_tokens=72, do_sample=False)
         line = tokenizer.decode(output[0, ids.shape[1]:], skip_special_tokens=True).strip()
-        match = re.fullmatch(r"([一-鿿]{2,6})[|｜]([一-鿿a-zA-Z0-9 ，。+、（）/-]{4,56})", line)
+        line = line.strip(" -*").replace("**", "")
+        match = re.fullmatch(r"([一-鿿A-Za-z]{2,8})\s*[|｜:：]\s*([一-鿿a-zA-Z0-9 ，。+、（）(),.·/：-]{4,64})", line)
         if match and re.search("[一-鿿]", match[2]):
             cache[repo["full_name"]] = list(match.groups())
+        else:
+            print("::warning::Invalid summary, retry next run:", repo["full_name"])
 
 
 def link(repo):

@@ -18,9 +18,9 @@
 
 <details><summary>过去七天 · 更多热门收藏</summary>
 
-- **TypeScript** · [stablyai/orca](https://github.com/stablyai/orca)　查看仓库介绍
+- **开发工具** · [stablyai/orca](https://github.com/stablyai/orca)　在桌面、手机或远程环境中管理多个编程助手
 - **知识管理** · [Tencent/WeKnora](https://github.com/Tencent/WeKnora)　把文档整理成可检索的知识库和自动维护的 Wiki
-- **开源系统** · [rustfs/rustfs](https://github.com/rustfs/rustfs)　高性能对象存储系统支持迁移和兼容其他S3兼容平台如MinIO和Ceph
+- **对象存储** · [rustfs/rustfs](https://github.com/rustfs/rustfs)　兼容 S3，支持从 MinIO 和 Ceph 迁移数据
 
 </details>
 <!-- /stars -->
