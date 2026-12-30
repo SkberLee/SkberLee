@@ -17,3 +17,5 @@
 [全部收藏 ↗](https://github.com/SkberLee?tab=stars) · [正在关注 ↗](https://github.com/SkberLee?tab=following)
 
 <img width="100%" src="./snake.svg" alt="贪吃蛇穿过我的 GitHub 贡献图">
+
+<img width="100%" src="./rooftop.svg" alt="像素猫在月色下的屋顶散步、看流星、打盹">
