@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380">
-<title>SkberLee · 冬 · 晴昼</title>
+<title>SkberLee · 冬 · 晨曦</title>
 <defs>
-<radialGradient id="sky" cx=".79" cy=".86" r=".73"><stop stop-color="#bafffb"/><stop offset=".38" stop-color="#52bdee"/><stop offset=".8" stop-color="#2364a6"/><stop offset="1" stop-color="#102b51"/></radialGradient>
+<radialGradient id="sky" cx=".79" cy=".86" r=".73"><stop stop-color="#ffe1a3"/><stop offset=".38" stop-color="#ee99a9"/><stop offset=".8" stop-color="#6262a5"/><stop offset="1" stop-color="#25254c"/></radialGradient>
 <linearGradient id="planet" x2=".4" y2="1"><stop stop-color="#9afaff"/><stop offset=".42" stop-color="#8588ff"/><stop offset="1" stop-color="#482588"/></linearGradient>
 <clipPath id="frame"><rect width="1200" height="380" rx="20"/></clipPath>
 </defs>

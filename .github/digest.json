@@ -30,5 +30,17 @@
   "stablyai/orca": [
     "开发工具",
     "在桌面、手机或远程环境中管理多个编程助手"
+  ],
+  "localsend/localsend": [
+    "跨平台文件发送器",
+    "替代AirDrop的开源解决方案"
+  ],
+  "requarks/wiki": [
+    "协作平台",
+    "用于创建和管理在线知识库。"
+  ],
+  "FloranceYeh/Filide-Fluctus-Cursor": [
+    "跨平台",
+    "动画鼠标指针引擎"
   ]
 }
