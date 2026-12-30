@@ -20,7 +20,7 @@
 
 - **TypeScript** · [stablyai/orca](https://github.com/stablyai/orca)　查看仓库介绍
 - **知识管理** · [Tencent/WeKnora](https://github.com/Tencent/WeKnora)　把文档整理成可检索的知识库和自动维护的 Wiki
-- **Rust** · [rustfs/rustfs](https://github.com/rustfs/rustfs)　查看仓库介绍
+- **开源系统** · [rustfs/rustfs](https://github.com/rustfs/rustfs)　高性能对象存储系统支持迁移和兼容其他S3兼容平台如MinIO和Ceph
 
 </details>
 <!-- /stars -->
