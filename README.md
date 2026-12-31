@@ -7,18 +7,18 @@
 </p>
 
 <!-- pet -->
-🐈 **Orbit** · Lv.3 · 34/100 XP　🐟 72　在屋顶散步
+🐈 **Orbit** · Lv.3 · 36/100 XP　🐟 73　正在屋顶打盹
 
 #### ✦ 最近收藏
 
 <!-- stars -->
+- **编辑器** · [pbakaus/impeccable](https://github.com/pbakaus/impeccable)　用于代码审查和审计，帮助识别AI错误。
 - **编辑器** · [aarushvan/Aorta](https://github.com/aarushvan/Aorta)　在本地查看 Git 提交历史
 - **资讯聚合** · [Thysrael/Horizon](https://github.com/Thysrael/Horizon)　构建个人新闻雷达，减少干扰，聚焦重要信息。
-- **跨平台文件发送器** · [localsend/localsend](https://github.com/localsend/localsend)　替代AirDrop的开源解决方案
 
 <details><summary>过去七天 · 更多热门收藏</summary>
 
-- **开发工具** · [stablyai/orca](https://github.com/stablyai/orca)　在桌面、手机或远程环境中管理多个编程助手
+- **跨平台文件发送器** · [localsend/localsend](https://github.com/localsend/localsend)　替代AirDrop的开源解决方案
 - **开发工具** · [gogs/gogs](https://github.com/gogs/gogs)　在自己的服务器上托管 Git 仓库
 - **知识管理** · [Tencent/WeKnora](https://github.com/Tencent/WeKnora)　把文档整理成可检索的知识库和自动维护的 Wiki
 
