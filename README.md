@@ -7,14 +7,14 @@
 </p>
 
 <!-- pet -->
-🐈 **Orbit** · Lv.3 · 30/100 XP　🐟 70　在屋顶散步
+🐈 **Orbit** · Lv.3 · 34/100 XP　🐟 72　在屋顶散步
 
 #### ✦ 最近收藏
 
 <!-- stars -->
+- **编辑器** · [aarushvan/Aorta](https://github.com/aarushvan/Aorta)　在本地查看 Git 提交历史
+- **资讯聚合** · [Thysrael/Horizon](https://github.com/Thysrael/Horizon)　构建个人新闻雷达，减少干扰，聚焦重要信息。
 - **跨平台文件发送器** · [localsend/localsend](https://github.com/localsend/localsend)　替代AirDrop的开源解决方案
-- **协作平台** · [requarks/wiki](https://github.com/requarks/wiki)　用于创建和管理在线知识库。
-- **跨平台** · [FloranceYeh/Filide-Fluctus-Cursor](https://github.com/FloranceYeh/Filide-Fluctus-Cursor)　动画鼠标指针引擎
 
 <details><summary>过去七天 · 更多热门收藏</summary>
 
