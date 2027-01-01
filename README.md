@@ -7,20 +7,20 @@
 </p>
 
 <!-- pet -->
-🐈 **Orbit** · Lv.3 · 46/100 XP　🐟 73　陪你写代码
+🐈 **Orbit** · Lv.3 · 68/100 XP　🐟 74　正在屋顶打盹
 
 #### ✦ 最近收藏
 
 <!-- stars -->
+- **窗口捕捉** · [jasonr26/loop_win_rust](https://github.com/jasonr26/loop_win_rust)　R 快速捕捉窗口
 - **编辑器** · [pbakaus/impeccable](https://github.com/pbakaus/impeccable)　用于代码审查和审计，帮助识别AI错误。
 - **编辑器** · [aarushvan/Aorta](https://github.com/aarushvan/Aorta)　在本地查看 Git 提交历史
-- **资讯聚合** · [Thysrael/Horizon](https://github.com/Thysrael/Horizon)　构建个人新闻雷达，减少干扰，聚焦重要信息。
 
 <details><summary>过去七天 · 更多热门收藏</summary>
 
 - **跨平台文件发送器** · [localsend/localsend](https://github.com/localsend/localsend)　替代AirDrop的开源解决方案
 - **开发工具** · [gogs/gogs](https://github.com/gogs/gogs)　在自己的服务器上托管 Git 仓库
-- **知识管理** · [Tencent/WeKnora](https://github.com/Tencent/WeKnora)　把文档整理成可检索的知识库和自动维护的 Wiki
+- **协作平台** · [requarks/wiki](https://github.com/requarks/wiki)　用于创建和管理在线知识库。
 
 </details>
 <!-- /stars -->
